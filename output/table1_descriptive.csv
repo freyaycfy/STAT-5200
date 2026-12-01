@@ -1,0 +1,14 @@
+characteristic,Total,No dental visit,Dental visit
+Unweighted N,"15,486","5,657","9,829"
+"Age, mean (SD)",66.1 (9.7),66.3 (10.0),66.0 (9.5)
+"Cognitive score, mean (SD)",16.3 (4.3),14.8 (4.5),16.9 (4.1)
+"Education years, mean (SD)",13.5 (3.0),12.2 (3.2),14.0 (2.7)
+Female,54.1%,49.4%,56.2%
+White,79.8%,72.3%,83.2%
+Black,10.7%,16.2%,8.2%
+Other race,9.5%,11.5%,8.6%
+Hispanic,10.3%,14.9%,8.2%
+Married or partnered,64.9%,55.4%,69.2%
+Fair or poor self-rated health,24.0%,38.0%,17.6%
+Medicare,52.7%,56.8%,50.8%
+Medicaid,9.9%,17.0%,6.7%

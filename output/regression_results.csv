@@ -1,0 +1,5 @@
+model,estimate_type,estimate,standard_error,conf_low,conf_high,p_value,n
+Model 1: Unadjusted,Percentage-point difference,11.977,0.524,10.949,13.004,<0.001,15486
+Model 2: Demographic adjustment,Percentage-point difference,10.681,0.595,9.514,11.848,<0.001,15405
+Model 3: Fully adjusted,Percentage-point difference,4.128,0.63,2.892,5.363,<0.001,15121
+Logistic regression: Fully adjusted,Odds ratio,1.244,0.034,1.165,1.329,<0.001,15121

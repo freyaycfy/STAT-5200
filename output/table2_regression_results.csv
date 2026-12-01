@@ -1,0 +1,5 @@
+Model,Effect estimate (95% CI),P-value,Sample size
+Model 1: Unadjusted,"11.98 pp (10.95, 13.00)",<0.001,"15,486"
+Model 2: Demographic adjustment,"10.68 pp (9.51, 11.85)",<0.001,"15,405"
+Model 3: Fully adjusted,"4.13 pp (2.89, 5.36)",<0.001,"15,121"
+Logistic regression: Fully adjusted,"OR 1.24 (1.17, 1.33)",<0.001,"15,121"
