@@ -1,4 +1,3 @@
-install.packages(c("dplyr", "readr", "broom", "sandwich"))
 # ============================================================
 # Core regression analysis
 # Outcome: dental visit during the previous two years

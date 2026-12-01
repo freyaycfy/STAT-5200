@@ -5,7 +5,7 @@
 # ============================================================
 
 # 1. Load packages ---------------------------------------------------------
-install.packages(c("haven", "dplyr", "readr"))
+
 library(haven)
 library(dplyr)
 library(readr)

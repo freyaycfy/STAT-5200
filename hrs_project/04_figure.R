@@ -1,4 +1,3 @@
-install.packages("ggplot2")
 # ============================================================
 # Figure: adjusted probability of dental-care utilization
 # ============================================================
