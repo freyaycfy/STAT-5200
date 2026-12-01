@@ -5,8 +5,15 @@ data/
 *.dat.gz
 *.sav
 *.sas7bdat
+*.rds
 
-# Temporary files
+# R temporary files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# System and temporary files
 .DS_Store
 *.log
 *.tmp
